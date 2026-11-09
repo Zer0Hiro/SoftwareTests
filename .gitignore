@@ -1,0 +1,64 @@
+# Build output
+[Bb]in/
+[Oo]bj/
+target/
+out/
+build/
+
+# Java compiled files and packages
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+hs_err_pid*
+replay_pid*
+
+# Maven
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# Gradle
+.gradle/
+!gradle/wrapper/gradle-wrapper.jar
+
+# .NET / Visual Studio
+*.user
+*.userosscache
+*.sln.docstates
+*.suo
+*.ncb
+*.pdb
+*.mdb
+*.ilk
+*.log
+*.dll
+*.exe
+*.cache
+*.obj
+*.vsix
+TestResults/
+[Tt]est[Rr]esult*/
+BenchmarkDotNet.Artifacts/
+packages/
+
+# IDE metadata
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+.classpath
+.project
+.settings/
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*~
