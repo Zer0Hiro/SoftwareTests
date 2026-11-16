@@ -36,6 +36,22 @@ class MoneyBagTest {
     }
 
 
+    @Test
+    // Test X:
+    // Checking functionality: Adding non-existing currency with amount 0 to the MoneyBag object.
+    // Input Data: this: Object MoneyBag with 10USD and 15CHF (Object MoneyBag(new Money(10, "USD"), new Money(15, "CHF"))).
+    //             Argument: object Money amount 0 and type EUR (object Money(0, "EUR"))
+    // Expected result: 10USD + 15CHF (object MoneyBag(new Money(10, "USD"), new Money(15, "CHF")))
+    void testAddMoney_NonExistingZeroCurrency() {
+        MoneyBag expected = mb10usd15chf;
+        IMoney result = mb10usd15chf.addMoney(new Money(0, "EUR"));
+        // assertTrue(expected.equals(result));
+        assertEquals(expected, result);
+//        System.out.println("testAddMoney_ExistingCurrency: " + result);
+    }
+
+
+
     // Test 9:
     // Checking functionality: Getting null as argument.
     // Input Data: this: Object MoneyBag with 10USD and 15CHF (Object MoneyBag(new Money(10, "USD"), new Money(15, "CHF"))).
