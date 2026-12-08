@@ -20,13 +20,7 @@ public class Student {
 
     @Override
     public boolean equals(Object other) {
-        if (this == other) {
-            return true;
-        }
-        if (!(other instanceof Student)) {
-            return false;
-        }
-        return id == ((Student) other).id;
+        return other instanceof Student student && id == student.id;
     }
 
     @Override
