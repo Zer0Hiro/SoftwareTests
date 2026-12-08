@@ -37,4 +37,16 @@ class TestGroup {
         assertFalse(added);
         assertEquals(1, group.size());
     }
+
+    @Test
+    void test_deleteStudent() {
+        Group group = new Group("SE-101");
+        Student student = new Student(1, "Dana");
+        group.addStudent(student);
+
+        group.deleteStudent(student);
+
+        assertFalse(group.contains(student));
+        assertEquals(0, group.size());
+    }
 }
