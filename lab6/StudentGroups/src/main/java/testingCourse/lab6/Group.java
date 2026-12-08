@@ -20,8 +20,12 @@ public class Group {
         return students.size();
     }
 
-    public void addStudent(Student student) {
+    public boolean addStudent(Student student) {
+        if (students.contains(student)) {
+            return false;
+        }
         students.add(student);
+        return true;
     }
 
     public boolean contains(Student student) {
