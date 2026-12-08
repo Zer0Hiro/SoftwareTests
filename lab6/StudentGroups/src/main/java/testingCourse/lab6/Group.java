@@ -21,6 +21,9 @@ public class Group {
     }
 
     public boolean addStudent(Student student) {
+        if (student == null) {
+            throw new IllegalArgumentException("student must not be null");
+        }
         if (contains(student)) {
             return false;
         }
