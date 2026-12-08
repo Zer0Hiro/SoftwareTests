@@ -1,6 +1,7 @@
 package testingCourse.lab6;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import org.junit.jupiter.api.Test;
 
@@ -12,5 +13,16 @@ class TestGroup {
 
         assertEquals("SE-101", group.getName());
         assertEquals(0, group.size());
+    }
+
+    @Test
+    void test_addStudent() {
+        Group group = new Group("SE-101");
+        Student student = new Student(1, "Dana");
+
+        group.addStudent(student);
+
+        assertTrue(group.contains(student));
+        assertEquals(1, group.size());
     }
 }
