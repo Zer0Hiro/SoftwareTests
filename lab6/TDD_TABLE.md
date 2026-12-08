@@ -22,5 +22,6 @@ Each row below is one git commit on branch `lab6-tdd`. Line numbers are the ones
 | 13 | Red | Add test for rejecting a null student (fails: nothing is thrown) | TestGroup.java | `test_addNullStudent()`, lines 65-71; import on line 5 | e55ee2c |
 | 14 | Green | Add code for rejecting a null student | Group.java | Lines 24-26 in `addStudent()` | ca6ee24 |
 | 15 | Refactor | Move the shared group and student into a `@BeforeEach` fixture | TestGroup.java | New `setUp()`, lines 13-20; every test method shortened | 5c99428 |
+| 16 | Refactor | Simplify `equals()` with a pattern-matching `instanceof` | Student.java | Line 23 in `equals()` (7 lines became 1) | 934d620 |
 
 **Result:** 6 tests, all passing.
