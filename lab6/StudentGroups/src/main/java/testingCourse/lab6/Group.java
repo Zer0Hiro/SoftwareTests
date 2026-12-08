@@ -32,7 +32,7 @@ public class Group {
         return students.contains(student);
     }
 
-    public void deleteStudent(Student student) {
-        students.remove(student);
+    public boolean deleteStudent(Student student) {
+        return students.remove(student);
     }
 }
