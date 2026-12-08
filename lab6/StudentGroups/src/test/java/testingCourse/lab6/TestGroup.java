@@ -2,6 +2,7 @@ package testingCourse.lab6;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertFalse;
+import static org.junit.jupiter.api.Assertions.assertThrows;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import org.junit.jupiter.api.Test;
@@ -59,5 +60,13 @@ class TestGroup {
 
         assertFalse(deleted);
         assertEquals(1, group.size());
+    }
+
+    @Test
+    void test_addNullStudent() {
+        Group group = new Group("SE-101");
+
+        assertThrows(IllegalArgumentException.class, () -> group.addStudent(null));
+        assertEquals(0, group.size());
     }
 }
