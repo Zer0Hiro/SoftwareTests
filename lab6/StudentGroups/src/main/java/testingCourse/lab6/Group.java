@@ -31,4 +31,8 @@ public class Group {
     public boolean contains(Student student) {
         return students.contains(student);
     }
+
+    public void deleteStudent(Student student) {
+        students.remove(student);
+    }
 }
