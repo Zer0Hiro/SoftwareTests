@@ -1,5 +1,9 @@
 package testingCourse.lab6;
 
+/**
+ * A student, identified by id. Two students with the same id are equal,
+ * which is how a group detects that a student is already in it.
+ */
 public class Student {
 
     private final int id;
