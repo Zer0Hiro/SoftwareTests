@@ -21,7 +21,7 @@ public class Group {
     }
 
     public boolean addStudent(Student student) {
-        if (students.contains(student)) {
+        if (contains(student)) {
             return false;
         }
         students.add(student);
