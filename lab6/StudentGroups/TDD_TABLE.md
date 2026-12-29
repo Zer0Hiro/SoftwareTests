@@ -1,10 +1,5 @@
 # Lab 6: TDD iterations
 
-**User story:** As a user, I need a program that lets me create groups of students. I also need to be able to add a student to a group and delete a student from it.
-
-Project: `StudentGroups/` (Maven, JUnit 5). Run the tests with `mvn test` inside `StudentGroups/`.
-Each row below is one git commit on branch `lab6-tdd`. Line numbers are the ones in the file right after that commit.
-
 | # | Stage | Description of iteration | Changed class | Changed method / lines in method | Commit |
 |---|-------|--------------------------|---------------|----------------------------------|--------|
 | 1 | Red | Add test for creating a group (does not compile: no `Group`) | TestGroup.java | `test_createGroup()`, lines 9-15 | 1eda4bb |
@@ -23,5 +18,3 @@ Each row below is one git commit on branch `lab6-tdd`. Line numbers are the ones
 | 14 | Green | Add code for rejecting a null student | Group.java | Lines 24-26 in `addStudent()` | ca6ee24 |
 | 15 | Refactor | Move the shared group and student into a `@BeforeEach` fixture | TestGroup.java | New `setUp()`, lines 13-20; every test method shortened | 5c99428 |
 | 16 | Refactor | Simplify `equals()` with a pattern-matching `instanceof` | Student.java | Line 23 in `equals()` (7 lines became 1) | 934d620 |
-
-**Result:** 6 tests, all passing.
