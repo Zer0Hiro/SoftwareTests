@@ -62,3 +62,8 @@ Desktop.ini
 *.temp
 *.swp
 *~
+
+# Visual Studio cache and generated Fakes
+.vs/
+FakesAssemblies/
+FakesDemo/
